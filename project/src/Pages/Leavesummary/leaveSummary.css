@@ -1,0 +1,78 @@
+/* leaveSummary.css */
+.leave-summary-page {
+  min-height: 100vh;
+  padding: 2rem;
+  background: #f0f4f8;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.ls-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 0.5rem;
+}
+
+.ls-header p {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.ls-main {
+  margin-top: 2rem;
+}
+
+.ls-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media(min-width: 768px) {
+  .ls-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.ls-card {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+.ls-card:hover {
+  transform: translateY(-5px);
+}
+
+.ls-card h2 {
+  font-size: 1.5rem;
+  color: #0f172a;
+  margin-bottom: 1rem;
+}
+
+.ls-card-item {
+  font-size: 1rem;
+  color: #334155;
+  margin: 0.5rem 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.ls-card.annual {
+  border-left: 5px solid #3b82f6; /* Blue accent */
+}
+
+.ls-card.personal {
+  border-left: 5px solid #10b981; /* Green accent */
+}
+
+.loading, .error {
+  min-height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  color: #1e293b;
+}
